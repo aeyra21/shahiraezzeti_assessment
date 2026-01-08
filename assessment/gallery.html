@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery</title>
+
+  <link rel="stylesheet" type="text/css" href="css/gallery_style.css">
+
+  <style>
+    body {
+      background-image: url('image/wallpaper.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    h1 {
+      text-align: center;
+      color: saddlebrown;
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 2.2em;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    img, video{
+      margin: 5px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px;
+    }
+
+    .gallery img {
+      max-width: 270px;
+      height: auto;
+      border-radius: 8px;
+      transition: transform 1s ease;
+    }
+
+    .animate {
+      transform: scale(1.2) rotate(5deg);
+      box-shadow: 0 6px 12px rgba(255, 255, 255, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Gallery</h1>
+
+  <div class="gallery">
+    <img src="image/healing.jpeg" alt="Healing" style="height: 200px; width:150px">
+    <img src="image/sisters.jpeg" alt="Sisters" style="height: 200px; width:270px">
+    <img src="image/photography.jpeg" alt="Photography" style="height: 200px; width:270px">
+    <img src="image/wana.jpeg" alt="Wana" style="height: 200px; width:270px">
+    <img src="image/faty.jpeg" alt="Faty" style="height: 200px; width:270px">
+    <img src="image/trip.jpeg" alt="Trip" style="height: 200px; width:150px">
+    <img src="image/ganu.jpeg" alt="Ganu" style="height: 200px; width:270px">
+    <img src="image/elly.jpeg" alt="Elly" style="height: 200px; width:150px">
+    <img src="image/them.jpeg" alt="Them" style="height: 200px; width:270px">
+    <video src="video/picnic.mp4" controls style="height: 220px; width:270px"></video>
+    <img src="image/alyaa.jpeg" alt="Alyaa" style="height: 200px; width:150px">
+    <img src="image/uniform.jpeg" alt="Uniform" style="height: 200px; width:150px">
+    <img src="image/majlis.jpeg" alt="Majlis" style="height: 200px; width:150px">
+    <img src="image/family.jpeg" alt="Family" style="height: 200px; width:270px">
+    <video src="video/atm.mp4" controls style="height: 220px; width:270px"></video>
+    <img src="image/internship.jpeg" alt="Internship" style="height: 200px; width:150px">
+    <img src="image/intern.jpeg" alt="Intern" style="height: 200px; width:270px">
+    <img src="image/misai.jpeg" alt="Misai" style="height: 200px; width:150px">
+    <img src="image/hehe.jpeg" alt="Hehe" style="height: 200px; width:150px">
+    <video src="video/cat.mp4" controls style="height: 220px; width:150px"></video>
+    <img src="image/hottie.jpeg" alt="Hottie" style="height: 200px; width:270px">
+    <img src="image/classmate.jpeg" alt="Classmate" style="height: 200px; width:270px">
+  </div>
+
+  <script>
+    const images = document.querySelectorAll('.gallery img');
+    let index = 0;
+
+    function animateNextImage() {
+      images.forEach(img => img.classList.remove('animate'));
+
+      images[index].classList.add('animate');
+
+      index = (index + 1) % images.length;
+    }
+
+    setInterval(animateNextImage, 3000);
+  </script>
+
+</body>
+</html>

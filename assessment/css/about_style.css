@@ -1,0 +1,109 @@
+body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url('image/wallpaper.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #fff;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 50px auto;
+      padding: 40px;
+      background-color: rgba(0, 0, 0, 0.65);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      font-family: 'Times New Roman', serif;
+      font-size: 42px;
+      color: sandybrown;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .photos {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .photos figure {
+      text-align: center;
+      color: navajowhite;
+      max-width: 220px;
+    }
+
+    .photos img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .photos img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 12px rgba(255, 255, 255, 0.3);
+    }
+
+    figcaption {
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    .nav-button {
+      display: block;
+      width: fit-content;
+      margin: 40px auto 0;
+      padding: 15px 30px;
+      background-color: rosybrown;
+      color: navajowhite;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 12px;
+      transition: background-color 0.3s ease, color 0.3s ease, letter-spacing 0.3s ease;
+    }
+
+    .nav-button:hover {
+      background-color: beige;
+      color: sandybrown;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .photos {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .photos figure {
+        max-width: 90%;
+      }
+    }

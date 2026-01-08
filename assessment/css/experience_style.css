@@ -1,0 +1,117 @@
+body {
+        background-image: url('image/wallpaper.jpeg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        margin: 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        color: #333;
+    }
+
+    h1 {
+        text-align: center;
+        color: sandybrown;
+        font-family: 'Times New Roman', Times, serif;
+        margin: 40px 20px 20px;
+        font-size: 2em;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+    }
+
+    table {
+        width: 95%;
+        margin: 0 auto 40px;
+        border-collapse: collapse;
+        background-color: rgba(255, 255, 255, 0.9);
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        overflow: hidden;
+    }
+
+    caption {
+        caption-side: top;
+        font-size: 1.2em;
+        font-weight: bold;
+        margin: 20px;
+        color: #444;
+    }
+
+    th, td {
+        padding: 20px;
+        border: 1px solid #ddd;
+        vertical-align: top;
+        text-align: center;
+    }
+
+    th {
+        background-color: #f8f0e3;
+        color: #a0522d;
+        font-size: 1em;
+    }
+
+    td:hover {
+        background-color: #fdf5e6;
+        transition: background-color 0.3s ease;
+    }
+
+    img {
+        width: 100%;
+        max-width: 250px;
+        height: auto;
+        border-radius: 8px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    p {
+        margin-top: 10px;
+        font-size: 0.95em;
+        line-height: 1.6;
+    }
+
+    a:link, a:visited {
+        color: beige;
+        background-color: rosybrown;
+        text-decoration: none;
+        text-align: center;
+        padding: 15px 30px;
+        display: block;
+        width: fit-content;
+        margin: 0 auto 40px;
+        border-radius: 12px;
+        font-weight: bold;
+        transition: background-color 0.3s ease, color 0.3s ease, letter-spacing 0.3s ease;
+    }
+
+    a:hover {
+        color: sandybrown;
+        background-color: beige;
+        letter-spacing: 1px;
+    }
+
+    @media (max-width: 768px) {
+        table, th, td {
+            display: block;
+            width: 100%;
+        }
+
+        th {
+            background-color: transparent;
+            font-size: 1.1em;
+            padding-top: 30px;
+            }
+
+        td {
+            border: none;
+            padding: 10px 20px;
+            }
+
+        img {
+            max-width: 90%;
+            }
+        }

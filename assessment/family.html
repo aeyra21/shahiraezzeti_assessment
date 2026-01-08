@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family</title>
+
+  <link rel="stylesheet" type="text/css" href="css/family_style.css">
+
+  <style>
+    body {
+      background-image: url('image/wallpaper.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #fff;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 40px;
+      background-color: rgba(0, 0, 0, 0.65);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      text-align: center;
+      color: sandybrown;
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 2.2em;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    h3 {
+      color: saddlebrown;
+      background-color: pink;
+      border: 3px dashed grey;
+      text-align: center;
+      font-family: Papyrus, cursive;
+      font-size: 1.2em;
+      padding: 10px;
+      margin-bottom: 30px;
+    }
+
+    .image-slider {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 30px;
+      animation: slideLeftRight 4s ease-in-out infinite alternate;
+    }
+
+    .image-slider img {
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .image-slider img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 12px rgba(255, 255, 255, 0.3);
+    }
+
+    @keyframes slideLeftRight {
+      from {
+        transform: translateX(-20px);
+      }
+      to {
+        transform: translateX(20px);
+      }
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .nav-button {
+      color: navajowhite;
+      background-color: rosybrown;
+      text-decoration: none;
+      padding: 15px 30px;
+      border-radius: 12px;
+      font-weight: bold;
+      transition: background-color 0.3s ease, color 0.3s ease, letter-spacing 0.3s ease;
+    }
+
+    .nav-button:hover {
+      color: sandybrown;
+      background-color: bisque;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 1.8em;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .image-slider {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .image-slider img {
+        width: 90%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <h1>Family</h1>
+    <h3>Love builds a home, and home builds us.</h3>
+
+    <div class="image-slider">
+      <img src="image/umi.jpeg" alt="My Mother" style="height: 200px; width:120px;">
+      <img src="image/raya_2023.jpeg" alt="Raya Celebration 2023" style="height: 200px; width:270px;">
+      <img src="image/abah.jpeg" alt="My Father" style="height: 200px; width:150px;">
+      <img src="image/family_2024.jpeg" alt="Family Photo 2024" style="height: 200px; width:250px;">
+    </div>
+
+    <p>
+      This is my family, a source of strength, love, and unwavering support. My father, <strong>Huzaimah @ Mohamad bin Abdullah</strong>, was a hardworking man who dedicated his life to ensuring his children could pursue higher education. At the end of 2024, he sadly passed away due to a heart attack. His sacrifices and quiet strength continue to live on in our hearts.
+    </p>
+
+    <p>
+      My mother, <strong>Rosnani binti Ahmad</strong>, is the heart of our home. Kind-hearted and endlessly patient, she became our greatest source of encouragement after my father's passing. Her love and resilience inspire us to keep moving forward.
+    </p>
+
+    <p>
+      I have five siblings: one elder sister, two elder brothers, and one younger sibling. I’m the second youngest. Alhamdulillah, all of us have succeeded in our studies, and we continue to support one another through every chapter of life. Our bond is strong, and our love keeps us close no matter where we are.
+    </p>
+
+    <footer>
+      <a href="gallery.html" target="_blank" class="nav-button">Continue to Gallery</a>
+    </footer>
+  </main>
+
+  <script>
+    alert("Enjoy browsing my page.");
+  </script>
+
+</body>
+</html>

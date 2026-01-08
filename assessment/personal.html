@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Website</title>
+  <link rel="stylesheet" href="css/personal_style.css" />
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Times New Roman', serif;
+      background-image: url('image/zeti.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      scroll-behavior: smooth;
+    }
+
+    header nav {
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.85);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: #8B4513;
+      text-decoration: none;
+      margin: 0 16px;
+      font-weight: 600;
+      font-size: 16px;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+    }
+
+    main {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .hero {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .hero img {
+      max-width: 300px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .hero h2 {
+      font-size: 24px;
+      color: #5a3e2b;
+      margin-top: 16px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: #3e2a1e;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .music-controls {
+      margin-left: 0px;
+    }
+
+    .music-controls button {
+      background-color: #8B4513;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      margin: 0 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: background-color 0.3s ease;
+    }
+
+    .music-controls button:hover {
+      background-color: #A0522D;
+    }
+
+    audio {
+      display: none;
+    }
+
+    footer.welcome-box {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: rgba(245, 245, 220, 0.95);
+      padding: 16px 24px;
+      border-radius: 16px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      max-width: 90%;
+      width: fit-content;
+      z-index: 1000;
+      animation: fadeInUp 1.2s ease-out;
+      transition: opacity 0.5s ease;
+    }
+
+    footer.welcome-box h1 {
+      margin: 5;
+      font-size: 30px;
+      color: #8B4513;
+    }
+
+    footer.welcome-box p {
+      margin: 8px 0 0;
+      font-size: 18px;
+      color: #5a3e2b;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        font-size: 14px;
+        margin: 0 10px;
+      }
+
+      footer.welcome-box h1 {
+        font-size: 20px;
+      }
+
+      footer.welcome-box p {
+        font-size: 14px;
+      }
+
+      .hero h2 {
+        font-size: 18px;
+      }
+
+      .hero p {
+        font-size: 14px;
+      }
+    }
+  </style>
+
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="about.html" target="_blank">ABOUT</a>
+      <a href="experience.html" target="_blank">EXPERIENCE</a>
+      <a href="education.html" target="_blank">EDUCATION</a>
+      <a href="family.html" target="_blank">FAMILY</a>
+      <a href="gallery.html" target="_blank">GALLERY</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="music-controls">
+      <button aria-label="Play background music" onclick="document.getElementById('bg-music').play()">Play Music</button>
+      <button aria-label="Pause background music" onclick="document.getElementById('bg-music').pause()">Pause Music</button>
+    </div>
+
+    <audio id="bg-music" controls>
+      <source src="audio/the_cradle_of_your_soul.mp3" type="audio/mp3">
+      Your browser does not support the audio element.
+    </audio>
+  </main>
+
+  <footer class="welcome-box">
+    <h1>WELCOME!</h1>
+    <p>Sharing everyday growth and family memories, one meaningful moment at a time.</p>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const footer = document.querySelector('.welcome-box');
+      footer.style.opacity = window.scrollY > 100 ? '0.7' : '1';
+    });
+  </script>
+
+</body>
+</html>
